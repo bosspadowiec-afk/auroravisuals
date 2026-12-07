@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "auroraclient",
+  "version": "${version}",
+  "name": "Aurora Client",
+  "description": "Wizualny klient: GUI pod P, HUD, Target ESP, Spotify, zorza polarna, efekty uderzen i zabojstw, FPS Boost.",
+  "authors": ["Aurora"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.aurora.client.AuroraClient"] },
+  "mixins": ["auroraclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "sodium": "*" }
+}
