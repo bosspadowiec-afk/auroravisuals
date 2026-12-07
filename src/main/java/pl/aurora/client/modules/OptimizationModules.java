@@ -2,7 +2,7 @@ package pl.aurora.client.modules;
 
 import net.minecraft.client.option.CloudRenderMode;
 import net.minecraft.client.option.GraphicsMode;
-import net.minecraft.client.option.ParticlesMode;
+import net.minecraft.particle.ParticlesMode;
 import net.minecraft.client.option.SimpleOption;
 import pl.aurora.client.module.Category;
 import pl.aurora.client.module.Module;
